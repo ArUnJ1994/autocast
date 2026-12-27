@@ -33,11 +33,11 @@ class Config(BaseSettings):
     queue_path: Path = _PROJECT_ROOT / "queue" / "topics.json"
 
     # ---- render settings (mirrored into the spine's config_snapshot) ----
-    voice: str = "af_heart"
+    voice: str = "ta-IN-ValluvarNeural"
     width: int = 1920
     height: int = 1080
-    fps: int = 30
-    target_len_s: int = 90
+    fps: int = 24
+    target_len_s: int = 180
 
     # ---- LLM providers (cascade order: gemini -> groq -> cloudflare -> cerebras)
     gemini_api_key: str | None = Field(default=None)
