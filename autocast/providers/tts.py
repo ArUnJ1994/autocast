@@ -33,7 +33,7 @@ SynthResult = tuple[str, list[dict] | None]
 
 # edge-tts voice for the keyless path (cfg.voice defaults to a Kokoro voice name,
 # which edge-tts would reject). Warm, neutral US male narrator — good for faceless.
-_EDGE_VOICE = "en-US-AndrewNeural"
+_EDGE_VOICE = "ta-IN-ValluvarNeural"
 
 
 def _dry_synth(text: str, out_wav: str, *, target_len_s: float) -> SynthResult:
@@ -125,6 +125,9 @@ def build_synth_providers(cfg: Config, *, text: str, base: str) -> list[Provider
     """Ordered real synth providers for ONE piece of text. Each returns the path
     of the audio file it wrote. Import/availability failures fall through."""
     voice = cfg.voice
+    # Tamil Neural voice is served by Edge TTS; Kokoro voice IDs are not compatible.
+    if voice.startswith("ta-"):
+        return [Provider("edge-tts", lambda: _synth_edge(text, base, voice))]
     return [
         Provider("kokoro-82m", lambda: _synth_kokoro(text, base, voice)),
         Provider("edge-tts", lambda: _synth_edge(text, base, _EDGE_VOICE)),
