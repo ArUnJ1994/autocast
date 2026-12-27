@@ -717,6 +717,61 @@ SEEDS: tuple[Seed, ...] = (
             },
         ),
     ),
+    Seed(
+        title="How a Four-Stroke Petrol Engine Works",
+        shots=(
+            {
+                "narration": "உங்கள் காரின் எஞ்சின் ஒவ்வொரு நொடியும் ஆயிரக்கணக்கான முறை ஒரு சிறிய வெடிப்பை கட்டுப்படுத்தி, அதை சுழற்சி இயக்கமாக மாற்றுகிறது. இதன் அடிப்படை ரகசியம் நான்கு ஸ்ட்ரோக்குகள். அவை இன்டேக், கம்ப்ரஷன், பவர், எக்ஸாஸ்ட்.",
+                "image_prompt": "photorealistic cutaway single-cylinder four-stroke petrol engine, polished aluminium cylinder head, piston, connecting rod, crankshaft, valves, studio lighting, engineering documentary, 16:9",
+                "motion": "zoom_in", "caption": "நான்கு ஸ்ட்ரோக்குகள்", "duration_s": 18.0,
+            },
+            {
+                "narration": "முதலில் இன்டேக் ஸ்ட்ரோக். பிஸ்டன் சிலிண்டருக்குள் கீழே நகர்கிறது. இன்டேக் வால்வு திறக்கப்படுகிறது; எக்ஸாஸ்ட் வால்வு மூடியே இருக்கும். பிஸ்டன் கீழே செல்லும்போது உருவாகும் குறைந்த அழுத்தம், காற்றையும் பெட்ரோல் எரிபொருள் துகள்களையும் சிலிண்டருக்குள் இழுக்கிறது.",
+                "image_prompt": "four-stroke engine intake stroke technical cutaway, piston moving downward, intake valve visibly open, exhaust valve closed, blue air fuel mixture entering, accurate mechanical cross section, cinematic 3D render",
+                "motion": "pan_right", "caption": "1. இன்டேக்", "duration_s": 18.0,
+            },
+            {
+                "narration": "இங்கே ஒரு முக்கியமான விஷயம்: பெட்ரோல் எஞ்சினில் காற்றும் எரிபொருளும் சரியான விகிதத்தில் கலந்து எரியக்கூடிய கலவையை உருவாக்குகின்றன. நேரடி எரிபொருள் செலுத்தும் எஞ்சின்களில் பெட்ரோல் சிலிண்டருக்குள்ளேயே செலுத்தப்படலாம். ஆனால் அடிப்படை நோக்கம் ஒன்றுதான்: எரிக்கத் தேவையான கலவையை உள்ளே கொண்டு வருவது.",
+                "image_prompt": "close detailed scientific visualization of atomized gasoline mixing with incoming air in an engine intake port, injector and intake valve, realistic engineering CGI",
+                "motion": "zoom_in", "caption": "காற்றும் பெட்ரோலும்", "duration_s": 18.0,
+            },
+            {
+                "narration": "இரண்டாவது கம்ப்ரஷன் ஸ்ட்ரோக். இப்போது இன்டேக் வால்வும் எக்ஸாஸ்ட் வால்வும் மூடப்படுகின்றன. கிராங்க்ஷாஃப்ட் தொடர்ந்து சுழலும்போது கனெக்டிங் ராட் பிஸ்டனை மேலே தள்ளுகிறது. சிலிண்டருக்குள் சிக்கிய கலவை சுருக்கப்படுகிறது; அதன் அழுத்தமும் வெப்பநிலையும் அதிகரிக்கின்றன.",
+                "image_prompt": "accurate four stroke petrol engine compression stroke cutaway, both valves closed, piston moving upward compressing air fuel mixture, red orange compressed gas, realistic 3D mechanical render",
+                "motion": "pan_left", "caption": "2. கம்ப்ரஷன்", "duration_s": 18.0,
+            },
+            {
+                "narration": "பிஸ்டன் மேலே வந்து டாப் டெட் சென்டரை அடைவதற்கு அருகில், ஸ்பார்க் பிளக் மின்பொறியை உருவாக்குகிறது. அந்தச் சிறிய மின்பொறி சுருக்கப்பட்ட காற்று பெட்ரோல் கலவையை பற்றவைக்கிறது. இது டீசல் எஞ்சின் போல கம்ப்ரஷனால் மட்டும் தானாகப் பற்றுவது அல்ல.",
+                "image_prompt": "spark plug electrode producing a precise electric spark inside compressed petrol air mixture near top dead centre, scientifically plausible combustion chamber CGI, dramatic macro",
+                "motion": "zoom_in", "caption": "ஸ்பார்க் பிளக்", "duration_s": 18.0,
+            },
+            {
+                "narration": "மூன்றாவது பவர் ஸ்ட்ரோக். எரிதல் காரணமாக சூடான வாயுக்கள் விரிவடைந்து மிக அதிக அழுத்தத்தை உருவாக்குகின்றன. அந்த அழுத்தம் பிஸ்டனை வலுவாக கீழே தள்ளுகிறது. இரண்டு வால்வுகளும் மூடியே இருக்கும். நான்கு ஸ்ட்ரோக்குகளில் கிராங்க்ஷாஃப்டுக்கு பயனுள்ள சக்தியை நேரடியாக வழங்குவது இந்த ஸ்ட்ரோக் மட்டுமே.",
+                "image_prompt": "four stroke engine power stroke realistic cutaway, controlled combustion flame expanding, piston driven downward, both valves closed, connecting rod transmitting force to crankshaft, cinematic engineering animation still",
+                "motion": "zoom_in", "caption": "3. பவர்", "duration_s": 22.0,
+            },
+            {
+                "narration": "பிஸ்டனின் நேர்கோட்டு இயக்கத்தை கனெக்டிங் ராட் கிராங்க்ஷாஃப்டின் சுழற்சி இயக்கமாக மாற்றுகிறது. ஃப்ளைவீல் அந்தச் சுழற்சியின் வேக வேறுபாட்டை சமப்படுத்த உதவுகிறது. இதன் மூலம் எஞ்சினிலிருந்து கிடைக்கும் சுழற்சி சக்தி கிளட்ச் அல்லது டிரான்ஸ்மிஷன் வழியாக சக்கரங்களை இயக்குகிறது.",
+                "image_prompt": "macro cutaway of connecting rod big end rotating crankshaft journal and flywheel, mechanical force path highlighted, realistic metallic 3D engineering visualization",
+                "motion": "pan_right", "caption": "இயக்கம் சுழற்சியாகிறது", "duration_s": 20.0,
+            },
+            {
+                "narration": "நான்காவது எக்ஸாஸ்ட் ஸ்ட்ரோக். கிராங்க்ஷாஃப்ட் பிஸ்டனை மீண்டும் மேலே நகர்த்துகிறது. எக்ஸாஸ்ட் வால்வு திறக்கிறது; இன்டேக் வால்வு மூடியிருக்கும். எரிந்த வாயுக்கள் சிலிண்டரிலிருந்து வெளியேற்றக் குழாய்க்கு தள்ளப்படுகின்றன. அடுத்த இன்டேக் ஸ்ட்ரோக்கிற்காக சிலிண்டர் தயாராகிறது.",
+                "image_prompt": "four stroke engine exhaust stroke cutaway, piston moving upward, exhaust valve open, intake valve closed, burnt gases flowing out through exhaust port, accurate 3D render",
+                "motion": "pan_left", "caption": "4. எக்ஸாஸ்ட்", "duration_s": 18.0,
+            },
+            {
+                "narration": "இந்த நான்கு ஸ்ட்ரோக்குகளுக்கும் கிராங்க்ஷாஃப்ட் இரண்டு முழு சுற்றுகள், அதாவது எழுநூற்று இருபது டிகிரி சுழல்கிறது. கேம்ஷாஃப்ட் கிராங்க்ஷாஃப்டின் பாதி வேகத்தில் சுழன்று வால்வுகளை சரியான நேரத்தில் திறந்து மூடுகிறது. இதுதான் வால்வு டைமிங்.",
+                "image_prompt": "technical 3D cutaway showing crankshaft completing two revolutions while camshaft rotates once, timing gears and valve train highlighted, clean engineering explainer",
+                "motion": "zoom_out", "caption": "720° கிராங்க் சுழற்சி", "duration_s": 20.0,
+            },
+            {
+                "narration": "இப்போது முழுச் சுழற்சியையும் நினைவில் கொள்ளுங்கள்: கலவை உள்ளே வருகிறது, சுருக்கப்படுகிறது, மின்பொறியால் எரிந்து பிஸ்டனை கீழே தள்ளுகிறது, பின்னர் எரிந்த வாயுக்கள் வெளியேறுகின்றன. இந்தச் சுழற்சி தொடர்ந்து மீண்டும் மீண்டும் நடப்பதால்தான் எஞ்சின் சீராக சக்தி உற்பத்தி செய்கிறது.",
+                "image_prompt": "hero wide cutaway view of complete four stroke single cylinder petrol engine with piston, valves, spark plug, connecting rod and crankshaft all visible, premium cinematic engineering CGI, dark studio background",
+                "motion": "zoom_out", "caption": "ஒரு முழு சுழற்சி", "duration_s": 20.0,
+            },
+        ),
+    ),
 )
 
 # Titles in seed order — the topic stage's evergreen seed list.
