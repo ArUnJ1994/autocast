@@ -8,6 +8,9 @@ name: autocast-daily
 # until the YouTube OAuth secrets are set (see README gate).
 
 on:
+  push:
+    branches:
+      - feature/four-stroke-engine-benchmark
   schedule:
     - cron: "0 6 * * *"   # 06:00 UTC daily (UTC only; may be delayed under load — fine)
   workflow_dispatch:       # manual trigger (the dashboard "retry / render" button)
@@ -56,6 +59,19 @@ jobs:
           YT_CLIENT_ID:         ${{ secrets.YT_CLIENT_ID }}
           YT_CLIENT_SECRET:     ${{ secrets.YT_CLIENT_SECRET }}
           YT_REFRESH_TOKEN:     ${{ secrets.YT_REFRESH_TOKEN }}
+
+      - name: Upload rendered benchmark and diagnostics
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: four-stroke-engine-${{ github.run_id }}
+          path: |
+            runs/*/assets/final.mp4
+            runs/*/assets/thumbnail.jpg
+            runs/*/run.json
+            runs/*/run.log.jsonl
+          if-no-files-found: warn
+          retention-days: 14
 
       - name: Commit state (always — a failed spine is history too, keeps cron alive)
         if: always()
